@@ -1,0 +1,64 @@
+import Link from "next/link";
+import { ArrowRight, Github } from "lucide-react";
+
+const why = [
+  ["Uber Parking launched Nov 9 for commuters", "Uber Parking went live in 15 US cities, Chicago included, and Uber is pitching it at commuters. Today, parking and rides are still separate purchases in the same app."],
+  ["Lyft’s parking perk ended in 2023: link parking to rides", "Parking sold as a perk next to rides did not last (Oct 2022 → May 2023). Linking parking to a ride gives drivers a reason to use both."],
+  ["Metropolis sells drive-in/drive-out: plate-first answer", "The plate read is the moment the driver arrives. Use it to dispatch the Uber pickup automatically, across partner garages, without owning the hardware."],
+];
+
+export default function Home() {
+  return (
+    <div className="font-sh text-black">
+      <header className="sticky top-0 z-10 bg-white/95 backdrop-blur border-b border-sh-border">
+        <div className="mx-auto max-w-5xl px-5 h-16 flex items-center justify-between gap-3">
+          <span className="font-semibold text-sm sm:text-base">Paul Millar · <span className="text-sh-slate5 font-medium">Concept for SpotHero by Uber</span></span>
+          <Link href="/demo" className="sh-btn !px-4 sm:!px-8 whitespace-nowrap">Try demo <ArrowRight size={16} /></Link>
+        </div>
+      </header>
+
+      <section className="mx-auto max-w-5xl px-5 py-16 sm:py-24">
+        <p className="text-[12px] font-semibold uppercase tracking-wider text-sh-blue">Park + Ride</p>
+        <h1 className="mt-3 text-[34px] sm:text-[40px] leading-tight font-semibold max-w-2xl">Park at the edge. Ride the last mile.</h1>
+        <p className="mt-4 text-[18px] leading-7 text-sh-slate5 max-w-2xl">A one-day prototype for the Senior Director of Engineering, Driver&apos;s League role. A Glen Ellyn commuter saves <b className="text-black">$12.50 a day</b> heading to 125 S Clark: a $12 West Loop garage plus an 8-minute Route Share, instead of $29 in the Loop.</p>
+        <div className="mt-8"><Link href="/demo" className="sh-btn !h-12 !px-8">Try the 60-second demo <ArrowRight size={18} /></Link></div>
+      </section>
+
+      <section className="bg-sh-soft">
+        <div className="mx-auto max-w-5xl px-5 py-16">
+          <h2 className="text-[32px] leading-10 font-semibold">Why this idea</h2>
+          <div className="mt-8 grid gap-5 md:grid-cols-3">
+            {why.map(([t, d], i) => (
+              <div key={i} className="bg-white border border-sh-border rounded-md p-6 shadow-[var(--shadow-card)]">
+                <div className="h-8 w-8 rounded-full bg-sh-blue text-white text-sm font-semibold flex items-center justify-center">{i + 1}</div>
+                <h3 className="mt-4 text-[20px] leading-7 font-semibold">{t}</h3>
+                <p className="mt-2 text-[15px] leading-6 text-sh-slate5">{d}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="mx-auto max-w-5xl px-5 py-16 grid gap-10 md:grid-cols-2">
+        <div>
+          <h2 className="text-[24px] font-semibold">What I&apos;d measure</h2>
+          <ul className="mt-4 space-y-2 text-[16px] leading-6 list-disc pl-5 marker:text-sh-blue">
+            <li>Park + Ride attach %</li><li>Rides per parking booking</li><li>% bookings with plate entry</li>
+          </ul>
+        </div>
+        <div>
+          <h2 className="text-[24px] font-semibold">How I built it</h2>
+          <p className="mt-4 text-[16px] leading-6 text-sh-slate5">Built in one sitting with Claude Code. This is how I run early product bets with my teams: build fast, put it in front of people, learn.</p>
+        </div>
+      </section>
+
+      <footer className="bg-sh-slate9 text-white">
+        <div className="mx-auto max-w-5xl px-5 py-8 text-sm space-y-2">
+          <div className="flex flex-wrap items-center gap-x-4 gap-y-1"><span className="font-semibold">Paul Millar</span>
+            <a className="inline-flex items-center gap-1 underline" href="https://github.com/pauljmillar" target="_blank" rel="noreferrer"><Github size={14} />GitHub</a></div>
+          <p className="opacity-80">Concept prototype · not affiliated with SpotHero or Uber. All garages, prices and times are illustrative and fictional.</p>
+        </div>
+      </footer>
+    </div>
+  );
+}

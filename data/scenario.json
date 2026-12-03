@@ -1,0 +1,34 @@
+{
+  "commuter": {
+    "origin": "Glen Ellyn, IL",
+    "destination": "SpotHero HQ",
+    "destinationAddress": "125 S Clark St",
+    "date": "Thu, Dec 10",
+    "window": { "start": "7:45 AM", "end": "5:30 PM" },
+    "vehicle": { "description": "Gray Model Y", "plate": "IL DMR 4417" }
+  },
+  "parkAndRide": {
+    "garage": { "name": "West Loop Commuter Garage", "address": "600 W Jackson Blvd", "price": 12.0, "entry": "plate", "driveMinutes": 42 },
+    "ride": { "product": "Route Share", "pickup": "Garage Level 1", "departs": "8:30 AM", "arrives": "8:38 AM", "minutes": 8, "price": 4.5 },
+    "walkMinutes": 1,
+    "arrive": "8:39 AM",
+    "deltaMinutes": 2,
+    "total": 16.5,
+    "savingsVsDowntown": 12.5,
+    "uberOneCredit": 1.2
+  },
+  "downtownOptions": [
+    { "name": "Clark & Monroe Self Park", "address": "130 S Clark St", "distanceMi": 0.1, "price": 29.0, "entry": "plate" },
+    { "name": "LaSalle Center Garage", "address": "120 S LaSalle St", "distanceMi": 0.2, "price": 34.0, "entry": "qr" }
+  ],
+  "arrival": {
+    "steps": [
+      { "time": "8:27 AM", "label": "Plate IL DMR 4417 recognized · gate open" },
+      { "time": "8:29 AM", "label": "Parked · Level 2" },
+      { "time": "8:30 AM", "label": "Route Share requested · Alicia, white Camry, 2 min · Level 1 pickup" }
+    ],
+    "driver": "Alicia",
+    "car": "White Camry"
+  },
+  "monthly": { "daysPerWeek": 4, "savings": 250 }
+}
