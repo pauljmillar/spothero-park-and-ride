@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowRight, Github, Mail } from "lucide-react";
+import { ArrowRight, Github, Linkedin, Mail } from "lucide-react";
 import Wordmarks from "@/components/Wordmarks";
 
 const why = [
@@ -56,7 +56,7 @@ export default function Home() {
         </div>
         <div>
           <h2 className="text-[24px] font-semibold">What is this</h2>
-          <p className="mt-4 text-[16px] leading-6 text-sh-slate5">I assume it is this way at SpotHero - we&apos;re building prototypes quickly to communicate ideas. For production changes, our teams use a frontier model to plan, a more efficient model to build, and a different AI lab for assistance with code review. At the time of this writing, my teams are still responsible for the code their agent produces</p>
+          <p className="mt-4 text-[16px] leading-6 text-sh-slate5">I assume it is this way at SpotHero too: We&apos;re building prototypes quickly to communicate ideas. For production changes, our teams use a frontier model to plan, a more efficient model to build, and a different AI lab for assistance with code review. At the time of this writing, my teams are still responsible for the code their agent produces</p>
         </div>
       </section>
 
@@ -64,6 +64,7 @@ export default function Home() {
         <div className="mx-auto max-w-5xl px-5 py-8 text-sm space-y-2">
           <div className="flex flex-wrap items-center gap-x-4 gap-y-1"><span className="font-semibold">Paul Millar</span>
             <a className="inline-flex items-center gap-1 underline" href="https://github.com/pauljmillar" target="_blank" rel="noreferrer"><Github size={14} />GitHub</a>
+            <a className="inline-flex items-center gap-1 underline" href="https://www.linkedin.com/in/paulmillar" target="_blank" rel="noreferrer"><Linkedin size={14} />LinkedIn</a>
             <a className="inline-flex items-center gap-1 underline" href="mailto:paul.millar@gmail.com"><Mail size={14} />Email</a></div>
           <p className="opacity-80">Concept prototype · not affiliated with SpotHero or Uber. All garages, prices and times are illustrative and fictional.</p>
         </div>
