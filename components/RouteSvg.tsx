@@ -10,7 +10,7 @@ export default function RouteSvg() {
       <text x="262" y="114" fontSize="11" fontWeight="600" textAnchor="middle">West Loop Garage</text>
       <path d="M322 40 m-7 -2 a7 7 0 1 1 14 0 c0 7 -7 14 -7 14 s-7 -7 -7 -14z" fill="#276EF1" transform="translate(0 -4)" />
       <circle cx="322" cy="34" r="2.5" fill="#fff" />
-      <text x="322" y="62" fontSize="11" fontWeight="600" textAnchor="end">125 S Clark</text>
+      <text x="306" y="32" fontSize="11" fontWeight="600" textAnchor="end">125 S Clark</text>
     </svg>
   );
 }

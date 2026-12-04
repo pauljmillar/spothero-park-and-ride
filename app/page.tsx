@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { ArrowRight, Github } from "lucide-react";
 import Wordmarks from "@/components/Wordmarks";
 
@@ -18,12 +19,17 @@ export default function Home() {
         </div>
       </header>
 
-      <section className="mx-auto max-w-5xl px-5 py-16 sm:py-24">
+      <section className="mx-auto max-w-5xl px-5 py-12 sm:py-20 grid gap-10 md:grid-cols-[1fr_300px] items-center">
+        <div>
         <div className="mb-6"><Wordmarks size="lg" /></div>
         <p className="text-[12px] font-semibold uppercase tracking-wider text-sh-blue">Park + Ride</p>
         <h1 className="mt-3 text-[34px] sm:text-[40px] leading-tight font-semibold max-w-2xl">Park at the edge. Ride the last mile.</h1>
         <p className="mt-4 text-[18px] leading-7 text-sh-slate5 max-w-2xl">A one-day prototype for the Senior Director of Engineering, Driver&apos;s League role. A Glen Ellyn commuter saves <b className="text-black">$12.50 a day</b> heading to 125 S Clark: a $12 West Loop garage plus an 8-minute Route Share, instead of $29 in the Loop.</p>
         <div className="mt-8"><Link href="/demo" className="sh-btn !h-12 !px-8">Try the 60-second demo <ArrowRight size={18} /></Link></div>
+        </div>
+        <Link href="/demo?step=2" className="justify-self-center block w-[260px] md:w-[300px]" aria-label="Open the demo">
+          <Image src="/step2.png" alt="Phone screen showing the Park + Ride trip: drive to a West Loop garage, then a Route Share, $16.50 vs $29.00" width={780} height={1688} priority className="w-full h-auto drop-shadow-[0_24px_40px_rgba(0,0,0,0.18)]" />
+        </Link>
       </section>
 
       <section className="bg-sh-soft">
