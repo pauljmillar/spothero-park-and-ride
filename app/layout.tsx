@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Plus_Jakarta_Sans, Inter } from "next/font/google";
-import { Analytics } from "@vercel/analytics/react";
+import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 
 const sh = Plus_Jakarta_Sans({ subsets: ["latin"], variable: "--font-sh", weight: ["400", "500", "600", "700"] });
