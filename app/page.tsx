@@ -64,7 +64,7 @@ export default function Home() {
         <div className="mx-auto max-w-5xl px-5 py-8 text-sm space-y-2">
           <div className="flex flex-wrap items-center gap-x-4 gap-y-1"><span className="font-semibold">Paul Millar</span>
             <a className="inline-flex items-center gap-1 underline" href="https://github.com/pauljmillar" target="_blank" rel="noreferrer"><Github size={14} />GitHub</a>
-            <a className="inline-flex items-center gap-1 underline" href="https://www.linkedin.com/in/paulmillar" target="_blank" rel="noreferrer"><Linkedin size={14} />LinkedIn</a>
+            <a className="inline-flex items-center gap-1 underline" href="https://www.linkedin.com/in/paul-millar-6078243/" target="_blank" rel="noreferrer"><Linkedin size={14} />LinkedIn</a>
             <a className="inline-flex items-center gap-1 underline" href="mailto:paul.millar@gmail.com"><Mail size={14} />Email</a></div>
           <p className="opacity-80">Concept prototype · not affiliated with SpotHero or Uber. All garages, prices and times are illustrative and fictional.</p>
         </div>
