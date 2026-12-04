@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { ArrowRight, Github } from "lucide-react";
+import Wordmarks from "@/components/Wordmarks";
 
 const why = [
   ["Uber Parking launched Nov 9 for commuters", "Uber Parking went live in 15 US cities, Chicago included, and Uber is pitching it at commuters. Today, parking and rides are still separate purchases in the same app."],
@@ -12,12 +13,13 @@ export default function Home() {
     <div className="font-sh text-black">
       <header className="sticky top-0 z-10 bg-white/95 backdrop-blur border-b border-sh-border">
         <div className="mx-auto max-w-5xl px-5 h-16 flex items-center justify-between gap-3">
-          <span className="font-semibold text-sm sm:text-base">Paul Millar · <span className="text-sh-slate5 font-medium">Concept for SpotHero by Uber</span></span>
+          <span className="flex items-center gap-3"><Wordmarks /><span className="hidden md:inline text-sm text-sh-slate5">· by Paul Millar</span></span>
           <Link href="/demo" className="sh-btn !px-4 sm:!px-8 whitespace-nowrap">Try demo <ArrowRight size={16} /></Link>
         </div>
       </header>
 
       <section className="mx-auto max-w-5xl px-5 py-16 sm:py-24">
+        <div className="mb-6"><Wordmarks size="lg" /></div>
         <p className="text-[12px] font-semibold uppercase tracking-wider text-sh-blue">Park + Ride</p>
         <h1 className="mt-3 text-[34px] sm:text-[40px] leading-tight font-semibold max-w-2xl">Park at the edge. Ride the last mile.</h1>
         <p className="mt-4 text-[18px] leading-7 text-sh-slate5 max-w-2xl">A one-day prototype for the Senior Director of Engineering, Driver&apos;s League role. A Glen Ellyn commuter saves <b className="text-black">$12.50 a day</b> heading to 125 S Clark: a $12 West Loop garage plus an 8-minute Route Share, instead of $29 in the Loop.</p>
